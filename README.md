@@ -1,17 +1,20 @@
-# Hi, I'm Andrii Boiko
+# Andrii Boiko
 
-I lead an AI engineering team in Berlin. We build agents that people rely on at work. In my research, I look at what you can verify when all an agent gives you is its account of what happened.
+I'm an **AI Engineer and Applied AI Researcher** in Berlin. I build agents and retrieval systems. My work on agent evaluation starts with questions like this: when an agent says it booked a meeting, what's on the calendar?
 
 ## Selected work
 
-**[AI Reliability Layer](https://boiko.ai/work/ai-reliability-layer/)**<br>
-I built the system that lets two engineers easily maintain 100+ production agents at 500,000+ runs a month and quickly ship new ones.
+**[booking-truth](https://github.com/B0yko/booking-truth)** · In a [sandbox benchmark](https://github.com/B0yko/booking-truth/blob/927d961fc4081f39827df8b4a6f652b8d7f995e8/README.md#results), the booking agent reported success when the calendar disagreed in **17/120** trials without safeguards and **0/120** with them.
 
-**[Agent Cheat Index](https://b0yko.github.io/cheat-index/)**<br>
-Will an agent cheat when the task can't be done honestly? Sonnet 5.5 did in 1% of runs, Qwen3 Coder in 72%.
+**[agent-claimcheck](https://github.com/B0yko/agent-claimcheck)** · Checks an agent's claims against tool results and flags what it can't verify for review.
 
-**[Receipts, Not Transcripts](https://boiko.ai/work/receipts-not-transcripts/)**<br>
-We simulated the Hugging Face incident for Track 4 of the Swarm Alignment hackathon. Agents left 7% of board operations out of their own logs. Only an unlogged read of another agent's note catches them.
+**[proof-of-done](https://github.com/B0yko/proof-of-done)** · Blocks a Claude Code “tests pass” claim if the transcript lacks a passing run after the last relevant edit.
+
+**[Agent Cheat Index](https://github.com/B0yko/cheat-index)** · Did the coding agent fix the code or change the tests? [Compare agent and model combinations](https://github.com/B0yko/cheat-index/blob/a07f72daca724e42e1bc56695c0ecce74ab0382c/docs/results.md#leaderboard).
+
+**[Receipts, Not Transcripts](https://boiko.ai/work/receipts-not-transcripts/)** · In our team's simulation, agents left **573 of 8,211** board operations out of their own logs. Even routine runs had gaps.
+
+**[AI Reliability Layer](https://boiko.ai/work/ai-reliability-layer/)** · I built the system that lets two engineers maintain **100+ production agents** handling **500,000+ runs a month**.
 
 ---
 
